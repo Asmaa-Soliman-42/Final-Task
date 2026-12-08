@@ -1,0 +1,123 @@
+                                                            /* التنسيق الجمالي لهيكل الصفحه والخط */
+body {background-color: #f7efe6;
+    color: #684e44;
+    font-family:Tahoma,Arial,sans-serif;
+    line-height: 1.7;
+    margin: 0;
+    padding: 30px;
+   } 
+                                                  /* التنسيق الجمالي الخاص ب الحاويه الرئيسيه للمحتوي */
+main { max-width: 900px;
+        margin: 0 auto;
+        background-color: #fffcf8;
+        padding: 30px;
+        border-radius: 16px;
+        box-shadow: 0 6px 24px rgba(104,  78, 68, 0.010);
+    }
+                                                        /* التنسيق الجمالي  للعنوان الرئيسي للبحث */
+h1   {  color:#6b2737 ;
+        font-size: 28px;
+        text-align: center;
+        padding: 15px 20px;
+        border: 2px solid #e6cfd6;
+        background-color: #f7e6ec;
+    }
+                                                             /* التنسيق الجمالي  للعناوين الفرعيه الكبيره  */
+h2   { color: #8b3a52;
+        font-size: 21px;
+        border: 2px solid #d8b4c0 ;
+        padding: 12px;
+        background-color: #f7efe6;
+    }
+                                                         /* التنسيق الجمالي الخاص بالفقرات */
+p    { font-weight:bold;
+        font-size: 16px;
+        margin: 10px;    
+    }
+                                                       /* التنسيق الجمالي الخاص بالصوره */
+img  { display: block;
+        max-width: 100%;
+        height: auto;
+        margin: 22px auto;
+        border-radius: 12px;  
+     }
+                                                            /* التنسيق الجمالي الخاص بالجدول */
+table { width: 100%;
+      border-collapse: collapse;
+      margin: 20px 0;
+     }
+                                                            /* التنسيق الجمالي الخاص بعناوين الجدول */
+th   {background-color: #f7e6ec;
+        color: #6b2737;
+        font-weight: bold;
+        border: 1px solid #d8b4c0;
+        text-align: right;
+        padding: 12px;
+        font-size: 17px; 
+   }
+                                                             /*  التنسيق الجمالي الخاص بخلايا الجدول */
+td   { border: 1px solid #d8b4c0;
+        padding: 12px;
+        text-align: right;
+    font-weight: bold;
+    }
+                                                       /* التنسيق الجمالي الخاص بقوائم المرتبه والقوائم الغير مرتبه */
+ul,ol { padding: 30px;
+        margin: 16px 0;
+     }
+                                             /* التنسيق الجمالي الخاص بعناصر القوائم المرتبه والقوائم الغير مرتبه  */
+li   { background-color: #f7efe6;
+        bottom: 1px solid #d8b4c0;
+        margin: 10px; 
+        color: #684e44;
+        padding: 10px;
+        font-weight: bold;
+    }
+                                                      /* التنسيق الجمالي للروابط وحاله الوقوف عليها */
+a    { color: #8b3a52;
+        text-decoration: none;
+        font-weight: bold;
+     }
+                                                  /* التنسيق الجمالي الخاص بحاله الوقوف علي الروابط */
+a:hover { text-decoration: underline;
+         color: #6b2737;
+     }
+                                                        /*تنسيق الجمالي للزر وتأثير التمرير عليه  */
+button { background-color: #8b3a52;
+    color: #ffffff;
+    font-family: Tahoma, Arial, sans-serif ;
+    font-size: 15px;
+    padding: 11px 22px;
+    border: 2px solid #6b2737;
+    border-radius: 8px;
+    margin: 12px 0;  
+font-weight: bold; 
+   }
+
+button:hover { background-color: #6b2737; 
+      }
+                                                                     /*  تنسيق جمالي لوسم اللمسه الجماليه الشريط المتحرك*/
+marquee { margin:15px  0 ;
+        text-align: center;
+        background-color: #fdf6f8;
+        color: #6b2737;
+        font-size: 15px;
+        font-weight: bold;
+        padding: 10px 14px;
+        border: 1px solid #e6cfd6;
+        border-radius: 12px;
+    }
+                                                                      /* التنسيق الجمالي لصندوق المراجع القابل للإظهار والإخفاء */
+details { background-color: #f7efe6;
+  border: 1px solid #d8b4c0;
+  border-radius: 8px;
+  padding: 12px;
+  margin: 15px 0;
+  }
+                                                        /* التنسيق الجمالي الخاص لعنوان المراجع الظاهر للضغط */
+summary { font-weight: bold;
+  color: #6b2737;
+  padding: 6px;
+   }  
+                   
+
